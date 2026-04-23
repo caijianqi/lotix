@@ -1,0 +1,51 @@
+@import "tailwindcss";
+
+@layer components {
+  .number-btn {
+    @apply flex flex-col items-center justify-center rounded-md text-xs cursor-pointer transition-all duration-150;
+    @apply active:scale-95;
+    min-width: 44px;
+    min-height: 52px;
+    padding: 2px;
+  }
+
+  .number-btn-red {
+    @apply bg-red-50 border border-red-300 text-red-800;
+  }
+
+  .number-btn-blue {
+    @apply bg-blue-50 border border-blue-300 text-blue-800;
+  }
+
+  .number-btn-green {
+    @apply bg-green-50 border border-green-300 text-green-800;
+  }
+
+  .number-btn-selected {
+    @apply ring-2 ring-offset-1;
+  }
+
+  .number-btn-red.number-btn-selected {
+    @apply ring-red-500 bg-red-100;
+  }
+
+  .number-btn-blue.number-btn-selected {
+    @apply ring-blue-500 bg-blue-100;
+  }
+
+  .number-btn-green.number-btn-selected {
+    @apply ring-green-500 bg-green-100;
+  }
+
+  .number-btn-disabled {
+    @apply opacity-40 cursor-not-allowed;
+  }
+
+  .zodiac-text {
+    @apply text-[10px] leading-tight opacity-80;
+  }
+
+  .element-text {
+    @apply text-[9px] leading-tight opacity-60;
+  }
+}
